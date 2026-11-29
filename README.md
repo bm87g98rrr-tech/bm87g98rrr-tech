@@ -4,6 +4,7 @@
 
 **Creating horror maps, story-driven worlds, mods & custom add-ons for Minecraft Java & Bedrock Edition.**
 
+[![Website](https://img.shields.io/badge/Website-www.btelling.site-FF9900?style=for-the-badge)](https://www.btelling.site/)
 [![CurseForge](https://img.shields.io/badge/CurseForge-BTelling-F16436?style=for-the-badge&logo=curseforge&logoColor=white)](https://www.curseforge.com/members/btelling)
 [![YouTube](https://img.shields.io/badge/YouTube-BTelling-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/channel/UCG4wjujKMunTitd5rNLmYqA)
 [![Download Map](https://img.shields.io/badge/Play-No%2C%20I'm%20Not%20a%20Human-111111?style=for-the-badge)](https://www.curseforge.com/minecraft-bedrock/maps/no-im-not-a-human-map)
